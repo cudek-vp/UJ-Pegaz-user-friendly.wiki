@@ -1,9 +1,3 @@
-# Pegaz before and after
-
-[[/images/before-after.png]]
-
-**Note:** the script works only for the url: https://pegaz.uj.edu.pl/my/ to which you are redirected automatically by Pegaz after logging in.
-
 # Firefox installation
 1. Add Greasemonkey extension to your browser:  [https://addons.mozilla.org/pl/firefox/addon/greasemonkey/](https://addons.mozilla.org/pl/firefox/addon/greasemonkey/)
 2. Open the file (use raw button to acquire plaintext content of the file)
