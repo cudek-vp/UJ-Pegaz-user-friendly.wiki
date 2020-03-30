@@ -6,6 +6,7 @@
    2. It this not happens for some reason
        1. copy the script content
        2. press the grease monkey button that should be in the top right of your browser
+       [[/images/add-script.png]]
        3. choose "Add new user script" from context menu
        4. paste and save the script
 4. Enjoy :) If the Pegaz is already opened, it needs reloading
@@ -19,5 +20,6 @@
        1. copy the script content
        2. press the grease monkey button that should be in the top right of your browser
        3. choose "Add new user script" from context menu
+       [[/images/add-script-chrome.png]]
        4. paste and save the script
 4. Enjoy :) If the Pegaz is already opened, it needs reloading
