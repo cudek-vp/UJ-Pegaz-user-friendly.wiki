@@ -10,5 +10,5 @@ Courses may be hidden by editing the script but don't worry it is pretty straigh
 
 1. Open the script
 2. Edit ``filteredList`` list inside the file. Follow the example that is specified inside a file, note that each course name must be specified exactly as it is displayed by Pegaz, must be surrounded by double quotes and a comma is required at the end of each line.
-
+----
 [[/images/usage.png]]
