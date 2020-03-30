@@ -9,4 +9,4 @@ Welcome to the UJ-Pegaz-user-friendly wiki!
 Contents:
 *  [[Configuration|Configuration]]
 *  [[Useage|Useage]].
-
+*  [[Scripts to download (see Configuration first)|Scripts]]
