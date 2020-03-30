@@ -7,4 +7,4 @@ Welcome to the UJ-Pegaz-user-friendly wiki!
 Contents:
 *  [[Installation|Installation]]
 *  [[Useage|Useage]]
-*  [[Scripts to download (see Configuration first)|Scripts]]
+*  [[Scripts to download (see Installation first)|Scripts]]
